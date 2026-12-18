@@ -2,7 +2,7 @@
 
 **Cloud Engineer (AWS) & Technical Support Specialist** based in Nigeria, open to remote roles with companies abroad.
 
-I build, secure, and troubleshoot AWS infrastructure — and I document what I build, including how I validated it and what broke along the way.
+I build, secure, and troubleshoot AWS infrastructure and I document what I build, including how I validated it and what broke along the way.
 
 ## Featured AWS projects
 
